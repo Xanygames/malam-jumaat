@@ -8,6 +8,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap">
 <link rel="stylesheet" href="gaya.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="ikon/ikon-192.png">
+<link rel="apple-touch-icon" href="ikon/ikon-180.png">
 <script type="importmap">{"imports":{"three":"./three/three.module.js"}}</script>
 </head><body>
 <canvas id="kv" aria-label="Kampung waktu malam"></canvas>
@@ -31,7 +34,7 @@
 <div id="tajuk">
   <h1>Malam Jumaat</h1>
   <p>Tangkap hantu, lawan hantu, dan campur dua hantu dalam satu kuali.</p>
-  <div><button id="mula" class="besar" disabled>Menyemak simpanan…</button><button id="semula" class="kecil" hidden>Mula dari awal</button><button id="kodT0" class="kecil" hidden>Ada kod simpanan?</button></div>
+  <div><button id="mula" class="besar" disabled>Menyemak simpanan…</button><button id="semula" class="kecil" hidden>Mula dari awal</button><button id="kodT0" class="kecil" hidden>Ada kod simpanan?</button><button id="pasang" class="kecil" hidden>Pasang di skrin utama</button></div>
 </div>
 <div id="tip" aria-live="polite" hidden></div>
 <div id="cartaL" hidden></div>
@@ -41,5 +44,5 @@
 <div id="helai" hidden></div>
 <noscript>Game ini perlukan JavaScript.</noscript>
 <div id="roti" role="status"></div>
-<script src="hantu.js"></script><script src="dunia.js"></script><script src="cerita.js"></script><script src="bekas.js"></script><script src="lagu.js"></script><script type="module" src="game.js"></script>
+<script src="pasang.js"></script><script src="hantu.js"></script><script src="dunia.js"></script><script src="cerita.js"></script><script src="bekas.js"></script><script src="lagu.js"></script><script type="module" src="game.js"></script>
 </body></html>
