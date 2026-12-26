@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Malam Jumaat</title>
+<meta name="description" content="Tangkap hantu kampung, lawan hantu, dan cari siapa pecahkan tempayan Atuk. Game 3D gaya 8-bit, percuma dalam pelayar.">
+<meta property="og:title" content="Malam Jumaat">
+<meta property="og:description" content="Atuk hilang, tempayan pecah, hantu berkeliaran. Main percuma dalam telefon atau komputer.">
+<meta name="theme-color" content="#0b0718">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="gaya.css">
+<script type="importmap">{"imports":{"three":"./three/three.module.js"}}</script>
+</head><body>
+<canvas id="kv" aria-label="Kampung waktu malam"></canvas>
+
+<div id="hud" hidden>
+  <button id="misi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 18-7-5-7 5z"/></svg><span><small id="misiB"></small><span id="misiT"></span></span></button>
+  <div id="kiriA"><div id="duit"><b id="duitT"></b><span id="balangT"></span></div><button id="jam" aria-label="Waktu dan cuaca"></button></div>
+</div>
+<div id="kawasan" aria-live="polite"></div><div id="kesan" aria-live="polite"></div>
+<div id="kawal" hidden>
+  <div id="pad" role="group" aria-label="Kawalan jalan"><i class="a"></i><i class="b"></i><i class="l"></i><i class="r"></i><u></u></div>
+  <div id="kanan"><button id="menuB">Menu</button><button id="aksi">Cakap</button></div>
+</div>
+
+<div id="lawan" hidden>
+  <div id="sepanduk" aria-hidden="true"></div>
+  <div id="kadB" class="kad"></div><div id="kadA" class="kad"></div>
+  <button id="cepat"></button><button id="cartaB">Elemen</button><div id="panel"><p id="log" aria-live="polite"></p><div id="pilih"></div></div>
+</div>
+
+<div id="tajuk">
+  <h1>Malam Jumaat</h1>
+  <p>Tangkap hantu, lawan hantu, dan campur dua hantu dalam satu kuali.</p>
+  <div><button id="mula" class="besar" disabled>Menyemak simpanan…</button><button id="semula" class="kecil" hidden>Mula dari awal</button><button id="kodT0" class="kecil" hidden>Ada kod simpanan?</button></div>
+</div>
+<div id="tip" aria-live="polite" hidden></div>
+<div id="cartaL" hidden></div>
+<div id="kotak" hidden></div>
+<div id="babK" hidden></div>
+<div id="naikK" hidden></div>
+<div id="helai" hidden></div>
+<noscript>Game ini perlukan JavaScript.</noscript>
+<div id="roti" role="status"></div>
+<script src="hantu.js"></script><script src="dunia.js"></script><script src="cerita.js"></script><script src="bekas.js"></script><script src="lagu.js"></script><script type="module" src="game.js"></script>
+</body></html>
